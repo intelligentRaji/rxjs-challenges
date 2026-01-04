@@ -1,8 +1,14 @@
 <header class="flex items-center p-4 bg-angular">
-  <span class="text-2xl font-bold tracking-wider">RxJS Challenges</span>
+  <a
+    routerLink="/"
+    class="text-2xl font-bold tracking-wider hover:opacity-90 transition-opacity"
+    >RxJS Challenges</a
+  >
 </header>
 
-<router-outlet class="main-content"></router-outlet>
+<div class="flex-1 px-4 flex flex-col">
+  <router-outlet />
+</div>
 
 <footer class="flex items-center p-4 bg-angular">
   <span class="text-xl font-bold tracking-wider">By Intelligent Raji</span>

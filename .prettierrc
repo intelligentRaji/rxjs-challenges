@@ -3,6 +3,7 @@
   "printWidth": 100,
   "tabWidth": 2,
   "trailingComma": "all",
+  "singleAttributePerLine": true,
   "overrides": [
     {
       "files": "*.html",

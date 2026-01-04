@@ -1,0 +1,40 @@
+@reference '#styles';
+
+[card] {
+  @apply px-8
+    py-4
+  bg-white
+    border-2
+  border-slate-200
+    rounded-xl
+    shadow-sm
+    flex
+    items-center
+    gap-4;
+
+  [card-accent] {
+    @apply text-pink-600
+      transition-all
+      duration-300;
+  }
+}
+
+a[card],
+button[card] {
+  @apply hover:shadow-md
+  hover:border-pink-500
+    transition-all
+    duration-300;
+
+  [card-accent] {
+    @apply text-slate-800
+      transition-all
+      duration-300;
+  }
+
+  &:hover {
+    [card-accent] {
+      @apply text-pink-600;
+    }
+  }
+}

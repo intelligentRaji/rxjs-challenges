@@ -1,0 +1,27 @@
+<div class="grid grid-cols-2 gap-8 h-full">
+  <div class="flex items-center justify-center rounded-2xl m-8">
+    <img
+      ngSrc="/images/raji.png"
+      alt="Raji"
+      width="500"
+      height="500"
+      priority
+      class="max-h-[500px] object-contain drop-shadow-2xl"
+    />
+  </div>
+
+  <div class="flex flex-col justify-center gap-4 pr-16">
+    <h2 class="text-3xl font-bold text-slate-800 mb-8 font-mono">Select a Challenge</h2>
+
+    @for (item of menuItems; track item.label) {
+      <a [routerLink]="item.route" card>
+        <span
+          class="w-12 h-12 rounded-lg bg-slate-100 group-hover:bg-pink-100 flex items-center justify-center text-xl transition-colors"
+        >
+          🚀
+        </span>
+        <span class="text-lg font-semibold" card-accent>{{ item.label }}</span>
+      </a>
+    }
+  </div>
+</div>

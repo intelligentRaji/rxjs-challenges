@@ -9,16 +9,20 @@
         "@schematics/angular:component": {
           "style": "css",
           "skipTests": true,
-          "displayBlock": true
+          "displayBlock": true,
+          "flat": false
         },
         "@schematics/angular:directive": {
-          "skipTests": true
+          "skipTests": true,
+          "flat": false
         },
         "@schematics/angular:pipe": {
-          "skipTests": true
+          "skipTests": true,
+          "flat": false
         },
         "@schematics/angular:service": {
-          "skipTests": true
+          "skipTests": true,
+          "flat": false
         }
       },
       "root": "",
@@ -36,7 +40,7 @@
                 "input": "public"
               }
             ],
-            "styles": ["src/tailwind.css", "src/styles.css"]
+            "styles": ["src/styles.css"]
           },
           "configurations": {
             "production": {
