@@ -1,6 +1,0 @@
-@reference '#styles';
-
-:host {
-  display: block;
-  @apply py-4;
-}

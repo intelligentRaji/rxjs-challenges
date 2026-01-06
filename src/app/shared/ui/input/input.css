@@ -1,0 +1,13 @@
+@reference '#styles';
+
+[cInput] {
+  @apply px-4 py-2 rounded-lg border-2 border-slate-200 outline-none transition-all duration-300;
+
+  &:focus {
+    @apply border-pink-500 shadow-sm;
+  }
+
+  &::placeholder {
+    @apply text-slate-400;
+  }
+}

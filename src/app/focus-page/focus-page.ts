@@ -1,10 +1,13 @@
 import { Component } from '@angular/core';
-import { Card } from '../shared/ui/card/card';
+import { TextField } from '../shared/ui/textfield/textfield';
+import { CInput } from '../shared/ui/input/input';
 
 @Component({
   selector: 'focus-page',
-  imports: [Card],
+  imports: [TextField, CInput],
   templateUrl: './focus-page.html',
-  styleUrl: './focus-page.css',
+  host: {
+    class: 'py-4 flex flex-col gap-4',
+  },
 })
 export class FocusPage {}

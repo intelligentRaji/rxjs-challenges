@@ -7,7 +7,9 @@ import { Card } from '../shared/ui/card/card';
   selector: 'home',
   imports: [RouterLink, NgOptimizedImage, Card],
   templateUrl: './home.html',
-  styleUrl: './home.scss',
+  host: {
+    class: 'flex grow items-center justify-center',
+  },
 })
 export class Home {
   menuItems = [{ label: 'Focus Challenge', route: '/focus' }];
