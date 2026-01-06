@@ -8,7 +8,7 @@ import { Card } from '../shared/ui/card/card';
   imports: [RouterLink, NgOptimizedImage, Card],
   templateUrl: './home.html',
   host: {
-    class: 'flex grow items-center justify-center',
+    class: 'flex grow items-center justify-center test2',
   },
 })
 export class Home {

@@ -4,7 +4,7 @@ import { provideStyles, WithStyles } from '../with-styles/with-styles';
 
 @Component({
   template: '',
-  styleUrl: './link.scss',
+  styleUrl: './link.css',
   encapsulation: ViewEncapsulation.None,
 })
 class LinkStyles {}
@@ -19,5 +19,8 @@ class LinkStyles {}
       inputs: ['routerLink: link'],
     },
   ],
+  host: {
+    class: 'test',
+  },
 })
 export class Link {}

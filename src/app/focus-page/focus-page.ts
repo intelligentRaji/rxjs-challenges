@@ -7,7 +7,7 @@ import { CInput } from '../shared/ui/input/input';
   imports: [TextField, CInput],
   templateUrl: './focus-page.html',
   host: {
-    class: 'py-4 flex flex-col gap-4',
+    class: 'py-4 flex flex-col gap-4 test',
   },
 })
 export class FocusPage {}
