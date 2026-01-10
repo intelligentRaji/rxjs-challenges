@@ -22,19 +22,19 @@ export const provideStyles = (styles: Type<unknown>) => {
   selector: '[withStyles]',
 })
 export class WithStyles {
+  private readonly styles = inject(STYLES);
   private readonly environmentInjector = inject(EnvironmentInjector);
   private readonly destroy = inject(DestroyRef);
-  private readonly refs = inject(STYLES, { self: true }).map((style) =>
-    createComponent(style, {
-      environmentInjector: this.environmentInjector,
-    }),
-  );
 
   constructor() {
-    this.destroy.onDestroy(() => {
-      for (const ref of this.refs) {
-        ref.destroy();
-      }
-    });
+    for (const style of this.styles) {
+      const component = createComponent(style, {
+        environmentInjector: this.environmentInjector,
+      });
+
+      this.destroy.onDestroy(() => {
+        component.destroy();
+      });
+    }
   }
 }

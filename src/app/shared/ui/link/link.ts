@@ -19,8 +19,5 @@ class LinkStyles {}
       inputs: ['routerLink: link'],
     },
   ],
-  host: {
-    class: 'test',
-  },
 })
 export class Link {}
