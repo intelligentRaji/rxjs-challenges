@@ -2,6 +2,7 @@ import { ChangeDetectionStrategy, Component, Directive, ViewEncapsulation } from
 import { provideStyles, WithStyles } from '../with-styles/with-styles';
 
 @Component({
+  selector: 'input-styles',
   template: '',
   styleUrl: './input.css',
   encapsulation: ViewEncapsulation.None,

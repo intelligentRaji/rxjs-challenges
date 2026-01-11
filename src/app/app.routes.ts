@@ -12,6 +12,6 @@ export const routes: Routes = [
   },
   {
     path: 'focus',
-    loadComponent: () => import('./focus-page/focus-page').then((m) => m.FocusPage),
+    loadComponent: () => import('./focus/focus').then((m) => m.Focus),
   },
 ];

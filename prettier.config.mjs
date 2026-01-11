@@ -1,23 +1,23 @@
-import path from "path";
-import { fileURLToPath } from "url";
+import path from 'path';
+import { fileURLToPath } from 'url';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 
 const config = {
   singleQuote: true,
-  printWidth: 100,
+  printWidth: 90,
   tabWidth: 2,
-  trailingComma: "all",
-  singleAttributePerLine: true,
+  trailingComma: 'all',
   overrides: [
     {
-      files: "*.html",
+      files: '*.html',
       options: {
-        parser: "angular"
-      }
-    }
+        parser: 'angular',
+      },
+      printWidth: 80,
+    },
   ],
-  plugins: [path.join(__dirname, "tools/prettier/plugin.mjs")]
-}
+  plugins: [path.join(__dirname, 'tools/prettier/plugin.mjs')],
+};
 
 export default config;

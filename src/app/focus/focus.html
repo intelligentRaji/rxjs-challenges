@@ -1,0 +1,53 @@
+<blockquote class="text-2xl">
+  Create a single Observable stream to watch for focus being present in the area
+</blockquote>
+
+<p class="flex flex-col gap-4">
+  <text-field>
+    <label>Just an input</label>
+    <input cInput placeholder="Focus can be here" />
+  </text-field>
+  <button cButton class="w-fit">I'm a button</button>
+</p>
+
+<div>
+  <span>Track focus in this block</span>
+  <div
+    focusInside
+    #inside="focusInside"
+    class="border-2 p-4"
+    [class.border-slate-200]="!inside.focusInside()"
+    [class.border-pink-500]="inside.focusInside()"
+  >
+    <p>
+      <select>
+        <option>Option 1</option>
+        <option>Option 1</option>
+      </select>
+    </p>
+
+    <p class="flex flex-col gap-2">
+      <input type="date" />
+      <button cButton class="w-fit">I'm a button</button>
+    </p>
+
+    <p>
+      <label>
+        <input name="radio" type="radio" />
+        Option 1
+      </label>
+      <label>
+        <input name="radio" type="radio" />
+        Option 2
+      </label>
+    </p>
+  </div>
+</div>
+
+<p class="flex flex-col gap-4">
+  <text-field>
+    <label>Just an input</label>
+    <input cInput placeholder="Focus can be here" />
+  </text-field>
+  <button cButton class="w-fit">I'm a button</button>
+</p>

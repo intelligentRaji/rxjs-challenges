@@ -19,7 +19,7 @@
     hover:border-pink-500
     hover:shadow-md
     active:scale-95
-    focus:outline-none
+    outline-pink-500
     disabled:opacity-50
     disabled:shadow-none;
 }

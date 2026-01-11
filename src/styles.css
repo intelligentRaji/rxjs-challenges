@@ -5,7 +5,11 @@
 }
 
 @utility bg-angular {
-  @apply bg-linear-to-r from-pink-600 to-red-600 text-white;
+  @apply
+    bg-linear-to-r
+    from-pink-600
+    to-red-600
+    text-white;
 }
 
 @font-face {
@@ -30,9 +34,19 @@
 }
 
 body {
-  @apply font-mono bg-slate-50;
+  @apply
+    font-mono
+    bg-slate-50;
 }
 
 blockquote {
-  @apply italic text-slate-800 border-l-4 border-pink-500 pl-6 bg-pink-100 rounded-md tracking-tighter w-1/2;
+  @apply
+    italic
+    text-slate-800
+    border-l-4
+    border-pink-500
+    pl-6
+    bg-pink-100
+    rounded-md
+    tracking-tighter;
 }
