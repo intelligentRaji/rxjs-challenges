@@ -6,11 +6,9 @@ import {
   map,
   merge,
   Observable,
-  of,
   repeat,
   shareReplay,
   startWith,
-  switchMap,
   takeUntil,
 } from 'rxjs';
 
@@ -29,8 +27,7 @@ export const FOCUSED_ELEMENT = new InjectionToken<Observable<EventTarget | null>
 
       const focusIn = fromEvent<FocusEvent>(document, 'focusin');
       const focusOut = fromEvent<FocusEvent>(document, 'focusout');
-      const mouseDown = of(null).pipe(
-        switchMap(() => fromEvent<MouseEvent>(document, 'mousedown')),
+      const mouseDown = fromEvent<MouseEvent>(document, 'mousedown').pipe(
         takeUntil(focusOut),
         repeat({ delay: () => focusIn }),
       );
