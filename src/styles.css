@@ -1,0 +1,52 @@
+@import 'tailwindcss';
+
+@theme {
+  --font-mono: 'Monaspace Krypton', monospace;
+}
+
+@utility bg-angular {
+  @apply
+    bg-linear-to-r
+    from-pink-600
+    to-red-600
+    text-white;
+}
+
+@font-face {
+  font-family: 'Monaspace Krypton';
+  src: url('/fonts/MonaspaceKryptonFrozen-Light.ttf') format('truetype');
+  font-weight: 300;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'Monaspace Krypton';
+  src: url('/fonts/MonaspaceKryptonFrozen-Regular.ttf') format('truetype');
+  font-weight: 400;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'Monaspace Krypton';
+  src: url('/fonts/MonaspaceKryptonFrozen-Bold.ttf') format('truetype');
+  font-weight: 700;
+  font-style: normal;
+}
+
+body {
+  @apply
+    font-mono
+    bg-slate-50;
+}
+
+blockquote {
+  @apply
+    italic
+    text-slate-800
+    border-l-4
+    border-pink-500
+    pl-6
+    bg-pink-100
+    rounded-md
+    tracking-tighter;
+}
